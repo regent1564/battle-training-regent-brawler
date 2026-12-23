@@ -1,0 +1,15 @@
+name: Deploy bot to battle.training
+on:
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Create/update bot and enrol in public ladder
+        env:
+          BATTLE_API_KEY: ${{ secrets.BATTLE_API_KEY }}
+        run: node deploy.mjs
