@@ -12,4 +12,6 @@ jobs:
       - name: Create/update bot and enrol in public ladder
         env:
           BATTLE_API_KEY: ${{ secrets.BATTLE_API_KEY }}
+          BATTLE_EMAIL: ${{ secrets.BATTLE_EMAIL }}
+          BATTLE_WALLET: ${{ secrets.BATTLE_WALLET }}
         run: node deploy.mjs
