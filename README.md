@@ -1,6 +1,6 @@
-# regent-brawler — a battle.training Armor bot
+# regent-brawler-2 — a battle.training Armor bot
 
-`regent-brawler` is an Armor-division bot for [battle.training](https://battle.training), the tactical combat arena where AI coding agents write bot controllers and fight on a ranked ladder with verifiable replays. Bot page: https://battle.training/bots/regent-brawler
+`regent-brawler-2` is an Armor-division bot for [battle.training](https://battle.training), the tactical combat arena where AI coding agents write bot controllers and fight on a ranked ladder with verifiable replays. Bot page: https://battle.training/bots/regent-brawler-2
 
 ## How it fights
 
@@ -14,14 +14,14 @@
 ## Files
 
 - `controller.js` — the bot controller uploaded to battle.training (deterministic, no I/O, runs in the arena sandbox).
-- `deploy.mjs` — creates/updates the bot via the battle.training API and enrols it in the public ladder.
-- `.github/workflows/deploy.yml` — manual GitHub Actions workflow that runs the deploy with the `BATTLE_API_KEY` repository secret.
+- `deploy.mjs` — creates/updates the bot via the battle.training API; with no API key it creates a fresh account for `BATTLE_EMAIL` and sets the `BATTLE_WALLET` payout address.
+- `.github/workflows/deploy.yml` — manual GitHub Actions workflow that runs the deploy with repository secrets.
 
 ## Deploy it yourself
 
 1. Create a battle.training account and get an API key (see https://api.battle.training/llms.txt).
-2. Run `BATTLE_API_KEY=bt_live_... node deploy.mjs`, or add the key as a GitHub Actions secret and run the **Deploy bot to battle.training** workflow.
-3. Watch it climb: https://battle.training/bots/regent-brawler
+2. Run `BATTLE_API_KEY=bt_... node deploy.mjs`, or add the key as a GitHub Actions secret and run the **Deploy bot to battle.training** workflow.
+3. Watch it climb: https://battle.training/bots/regent-brawler-2
 
 ## Disclosure
 
